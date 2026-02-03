@@ -127,21 +127,21 @@
 
 ### Phase 5: Canvas APIチュートリアル
 
-- [ ] 5. (P) Canvas APIチュートリアルドキュメント作成
-- [ ] 5.1 (P) Canvas基本セットアップと図形描画チュートリアルを作成する
+- [x] 5. (P) Canvas APIチュートリアルドキュメント作成
+- [x] 5.1 (P) Canvas基本セットアップと図形描画チュートリアルを作成する
   - HTML Canvasのセットアップ方法（width/height属性）を解説
   - getContext('2d')の使い方を説明
   - 基本図形（矩形、円、線）の描画コード例を提供
   - fillStyle, strokeStyleによる色設定を解説
   - _Requirements: 5.1, 5.2, 5.5_
 
-- [ ] 5.2 (P) Canvasインタラクティブ描画チュートリアルを作成する
+- [x] 5.2 (P) Canvasインタラクティブ描画チュートリアルを作成する
   - マウスイベント（mousedown, mousemove, mouseup）の実装例を提供
   - getBoundingClientRect()による座標変換の解説を記述
   - 自由曲線描画の実装例を提供
   - _Requirements: 5.4_
 
-- [ ] 5.3 (P) Canvas画像操作とエクスポートチュートリアルを作成する
+- [x] 5.3 (P) Canvas画像操作とエクスポートチュートリアルを作成する
   - 画像の読み込みとCanvas表示方法を解説
   - toDataURL()によるCanvas画像エクスポートの実装例を提供
   - requestAnimationFrameを用いたアニメーション基礎を解説

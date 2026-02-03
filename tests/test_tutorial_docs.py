@@ -322,6 +322,86 @@ class TestJavaScriptTutorials:
                 f"DOM操作とイベント処理チュートリアルに「{section}」の記述がありません"
 
 
+class TestCanvasTutorials:
+    """Canvas APIチュートリアル固有のテスト"""
+
+    def test_canvas_basics_tutorial_exists(self):
+        """Canvas基本セットアップと図形描画チュートリアルが存在することを確認"""
+        tutorial_file = Path("tutorials/05_canvas/01_canvas_basics.md")
+        assert tutorial_file.exists(), \
+            "tutorials/05_canvas/01_canvas_basics.md が存在しません"
+
+    def test_canvas_basics_has_required_sections(self):
+        """Canvas基本チュートリアルに必須セクションがあることを確認"""
+        tutorial_file = Path("tutorials/05_canvas/01_canvas_basics.md")
+        if not tutorial_file.exists():
+            pytest.skip("Canvas基本チュートリアルが存在しません")
+
+        content = tutorial_file.read_text(encoding='utf-8')
+        required_sections = [
+            "学習目標",
+            "Canvas",
+            "getContext",
+            "fillRect",  # 矩形描画
+            "arc",  # 円描画
+            "fillStyle",
+            "strokeStyle",
+        ]
+
+        for section in required_sections:
+            assert section in content, \
+                f"Canvas基本チュートリアルに「{section}」の記述がありません"
+
+    def test_canvas_interactive_tutorial_exists(self):
+        """Canvasインタラクティブ描画チュートリアルが存在することを確認"""
+        tutorial_file = Path("tutorials/05_canvas/02_canvas_interactive.md")
+        assert tutorial_file.exists(), \
+            "tutorials/05_canvas/02_canvas_interactive.md が存在しません"
+
+    def test_canvas_interactive_has_required_sections(self):
+        """Canvasインタラクティブチュートリアルに必須セクションがあることを確認"""
+        tutorial_file = Path("tutorials/05_canvas/02_canvas_interactive.md")
+        if not tutorial_file.exists():
+            pytest.skip("Canvasインタラクティブチュートリアルが存在しません")
+
+        content = tutorial_file.read_text(encoding='utf-8')
+        required_sections = [
+            "学習目標",
+            "mousedown",
+            "mousemove",
+            "mouseup",
+            "getBoundingClientRect",
+        ]
+
+        for section in required_sections:
+            assert section in content, \
+                f"Canvasインタラクティブチュートリアルに「{section}」の記述がありません"
+
+    def test_canvas_image_export_tutorial_exists(self):
+        """Canvas画像操作とエクスポートチュートリアルが存在することを確認"""
+        tutorial_file = Path("tutorials/05_canvas/03_canvas_image_export.md")
+        assert tutorial_file.exists(), \
+            "tutorials/05_canvas/03_canvas_image_export.md が存在しません"
+
+    def test_canvas_image_export_has_required_sections(self):
+        """Canvas画像エクスポートチュートリアルに必須セクションがあることを確認"""
+        tutorial_file = Path("tutorials/05_canvas/03_canvas_image_export.md")
+        if not tutorial_file.exists():
+            pytest.skip("Canvas画像エクスポートチュートリアルが存在しません")
+
+        content = tutorial_file.read_text(encoding='utf-8')
+        required_sections = [
+            "学習目標",
+            "drawImage",
+            "toDataURL",
+            "requestAnimationFrame",
+        ]
+
+        for section in required_sections:
+            assert section in content, \
+                f"Canvas画像エクスポートチュートリアルに「{section}」の記述がありません"
+
+
 class TestRequirementsFile:
     """requirements.txtとpackage.jsonの検証"""
 
