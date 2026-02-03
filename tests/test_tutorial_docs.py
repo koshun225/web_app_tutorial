@@ -242,6 +242,86 @@ class TestDjangoTutorials:
                 f"Django Admin管理画面チュートリアルに「{section}」の記述がありません"
 
 
+class TestJavaScriptTutorials:
+    """JavaScriptチュートリアル固有のテスト"""
+
+    def test_array_methods_tutorial_exists(self):
+        """配列メソッドチュートリアルが存在することを確認"""
+        tutorial_file = Path("tutorials/04_javascript/02_array_methods.md")
+        assert tutorial_file.exists(), \
+            "tutorials/04_javascript/02_array_methods.md が存在しません"
+
+    def test_array_methods_has_required_sections(self):
+        """配列メソッドチュートリアルに必須セクションがあることを確認"""
+        tutorial_file = Path("tutorials/04_javascript/02_array_methods.md")
+        if not tutorial_file.exists():
+            pytest.skip("配列メソッドチュートリアルが存在しません")
+
+        content = tutorial_file.read_text(encoding='utf-8')
+        required_sections = [
+            "学習目標",
+            "map",
+            "filter",
+            "reduce",
+            "スプレッド演算子",
+        ]
+
+        for section in required_sections:
+            assert section in content, \
+                f"配列メソッドチュートリアルに「{section}」の記述がありません"
+
+    def test_async_promise_tutorial_exists(self):
+        """非同期処理とPromiseチュートリアルが存在することを確認"""
+        tutorial_file = Path("tutorials/04_javascript/03_async_promise.md")
+        assert tutorial_file.exists(), \
+            "tutorials/04_javascript/03_async_promise.md が存在しません"
+
+    def test_async_promise_has_required_sections(self):
+        """非同期処理とPromiseチュートリアルに必須セクションがあることを確認"""
+        tutorial_file = Path("tutorials/04_javascript/03_async_promise.md")
+        if not tutorial_file.exists():
+            pytest.skip("非同期処理とPromiseチュートリアルが存在しません")
+
+        content = tutorial_file.read_text(encoding='utf-8')
+        required_sections = [
+            "学習目標",
+            "Promise",
+            "async",
+            "await",
+            "fetch",
+            "try-catch",
+        ]
+
+        for section in required_sections:
+            assert section in content, \
+                f"非同期処理とPromiseチュートリアルに「{section}」の記述がありません"
+
+    def test_dom_events_tutorial_exists(self):
+        """DOM操作とイベント処理チュートリアルが存在することを確認"""
+        tutorial_file = Path("tutorials/04_javascript/04_dom_events.md")
+        assert tutorial_file.exists(), \
+            "tutorials/04_javascript/04_dom_events.md が存在しません"
+
+    def test_dom_events_has_required_sections(self):
+        """DOM操作とイベント処理チュートリアルに必須セクションがあることを確認"""
+        tutorial_file = Path("tutorials/04_javascript/04_dom_events.md")
+        if not tutorial_file.exists():
+            pytest.skip("DOM操作とイベント処理チュートリアルが存在しません")
+
+        content = tutorial_file.read_text(encoding='utf-8')
+        required_sections = [
+            "学習目標",
+            "querySelector",
+            "addEventListener",
+            "click",
+            "submit",
+        ]
+
+        for section in required_sections:
+            assert section in content, \
+                f"DOM操作とイベント処理チュートリアルに「{section}」の記述がありません"
+
+
 class TestRequirementsFile:
     """requirements.txtとpackage.jsonの検証"""
 
