@@ -50,7 +50,7 @@
   - http://localhost:8000/docs でSwagger UIを確認する手順を解説
   - _Requirements: 2.1, 2.6_
 
-- [ ] 2.2 FastAPI CRUD APIチュートリアルを作成する
+- [x] 2.2 FastAPI CRUD APIチュートリアルを作成する
   - Pydanticモデルの定義方法を解説（ItemCreate, Item）
   - POST /items（作成）のエンドポイント実装例を提供
   - GET /items（一覧取得）のエンドポイント実装例を提供
@@ -59,7 +59,7 @@
   - よくあるエラー（404, バリデーションエラー）の対処法を記述
   - _Requirements: 2.2, 2.4_
 
-- [ ] 2.3 FastAPI非同期処理とデータベース連携チュートリアルを作成する
+- [x] 2.3 FastAPI非同期処理とデータベース連携チュートリアルを作成する
   - async/awaitの基本概念を解説
   - SQLAlchemyを用いたデータベース接続例を提供
   - 非同期CRUD操作の実装例を記述
@@ -68,29 +68,29 @@
 
 ### Phase 3: Djangoチュートリアル
 
-- [ ] 3. (P) Djangoチュートリアルドキュメント作成
-- [ ] 3.1 (P) Django入門：プロジェクト作成チュートリアルを作成する
+- [x] 3. (P) Djangoチュートリアルドキュメント作成
+- [x] 3.1 (P) Django入門：プロジェクト作成チュートリアルを作成する
   - Djangoのインストール手順を記述
   - `django-admin startproject`コマンドの使い方を解説
   - プロジェクト構造（settings.py, urls.py, wsgi.py）を説明
   - `python manage.py runserver`で開発サーバーを起動する手順を記述
   - _Requirements: 3.1_
 
-- [ ] 3.2 (P) Djangoモデルとデータベースチュートリアルを作成する
+- [x] 3.2 (P) Djangoモデルとデータベースチュートリアルを作成する
   - Djangoモデルの定義方法を解説（models.Model継承）
   - フィールドタイプ（CharField, IntegerField, DateTimeField）の使い方を説明
   - `python manage.py makemigrations`と`migrate`の使い方を解説
   - Django ORMを用いたCRUD操作の実装例を提供
   - _Requirements: 3.2, 3.3, 3.6_
 
-- [ ] 3.3 (P) Django REST Frameworkチュートリアルを作成する
+- [x] 3.3 (P) Django REST Frameworkチュートリアルを作成する
   - Django REST Frameworkのインストール手順を記述
   - Serializerの定義方法を解説
   - ViewSetとRouterを用いたAPI実装例を提供
   - django-cors-headersの設定方法を解説
   - _Requirements: 3.4_
 
-- [ ] 3.4 (P) Django Admin管理画面チュートリアルを作成する
+- [x] 3.4 (P) Django Admin管理画面チュートリアルを作成する
   - admin.pyでのモデル登録方法を解説
   - 管理画面のカスタマイズ例（list_display, search_fields）を提供
   - スーパーユーザーの作成手順を記述

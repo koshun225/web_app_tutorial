@@ -139,6 +139,109 @@ class TestCodeSamples:
                 f"{js_file}にコメントがありません"
 
 
+class TestDjangoTutorials:
+    """Djangoチュートリアル固有のテスト"""
+
+    def test_django_intro_tutorial_exists(self):
+        """Django入門チュートリアルが存在することを確認"""
+        tutorial_file = Path("tutorials/03_django/01_django_intro.md")
+        assert tutorial_file.exists(), \
+            "tutorials/03_django/01_django_intro.md が存在しません"
+
+    def test_django_intro_has_required_sections(self):
+        """Django入門チュートリアルに必須セクションがあることを確認"""
+        tutorial_file = Path("tutorials/03_django/01_django_intro.md")
+        if not tutorial_file.exists():
+            pytest.skip("Django入門チュートリアルが存在しません")
+
+        content = tutorial_file.read_text(encoding='utf-8')
+        required_sections = [
+            "学習目標",
+            "Django",  # Djangoの説明
+            "インストール",
+            "startproject",  # プロジェクト作成
+            "runserver",  # サーバー起動
+        ]
+
+        for section in required_sections:
+            assert section in content, \
+                f"Django入門チュートリアルに「{section}」の記述がありません"
+
+    def test_django_models_tutorial_exists(self):
+        """Djangoモデルチュートリアルが存在することを確認"""
+        tutorial_file = Path("tutorials/03_django/02_django_models.md")
+        assert tutorial_file.exists(), \
+            "tutorials/03_django/02_django_models.md が存在しません"
+
+    def test_django_models_has_required_sections(self):
+        """Djangoモデルチュートリアルに必須セクションがあることを確認"""
+        tutorial_file = Path("tutorials/03_django/02_django_models.md")
+        if not tutorial_file.exists():
+            pytest.skip("Djangoモデルチュートリアルが存在しません")
+
+        content = tutorial_file.read_text(encoding='utf-8')
+        required_sections = [
+            "models.Model",
+            "CharField",
+            "makemigrations",
+            "migrate",
+            "ORM",
+        ]
+
+        for section in required_sections:
+            assert section in content, \
+                f"Djangoモデルチュートリアルに「{section}」の記述がありません"
+
+    def test_django_rest_framework_tutorial_exists(self):
+        """Django REST Frameworkチュートリアルが存在することを確認"""
+        tutorial_file = Path("tutorials/03_django/03_django_rest_framework.md")
+        assert tutorial_file.exists(), \
+            "tutorials/03_django/03_django_rest_framework.md が存在しません"
+
+    def test_django_rest_framework_has_required_sections(self):
+        """Django REST Frameworkチュートリアルに必須セクションがあることを確認"""
+        tutorial_file = Path("tutorials/03_django/03_django_rest_framework.md")
+        if not tutorial_file.exists():
+            pytest.skip("Django REST Frameworkチュートリアルが存在しません")
+
+        content = tutorial_file.read_text(encoding='utf-8')
+        required_sections = [
+            "REST Framework",
+            "Serializer",
+            "ViewSet",
+            "Router",
+            "CORS",
+        ]
+
+        for section in required_sections:
+            assert section in content, \
+                f"Django REST Frameworkチュートリアルに「{section}」の記述がありません"
+
+    def test_django_admin_tutorial_exists(self):
+        """Django Admin管理画面チュートリアルが存在することを確認"""
+        tutorial_file = Path("tutorials/03_django/04_django_admin.md")
+        assert tutorial_file.exists(), \
+            "tutorials/03_django/04_django_admin.md が存在しません"
+
+    def test_django_admin_has_required_sections(self):
+        """Django Admin管理画面チュートリアルに必須セクションがあることを確認"""
+        tutorial_file = Path("tutorials/03_django/04_django_admin.md")
+        if not tutorial_file.exists():
+            pytest.skip("Django Admin管理画面チュートリアルが存在しません")
+
+        content = tutorial_file.read_text(encoding='utf-8')
+        required_sections = [
+            "admin.py",
+            "admin.site.register",
+            "list_display",
+            "createsuperuser",
+        ]
+
+        for section in required_sections:
+            assert section in content, \
+                f"Django Admin管理画面チュートリアルに「{section}」の記述がありません"
+
+
 class TestRequirementsFile:
     """requirements.txtとpackage.jsonの検証"""
 
