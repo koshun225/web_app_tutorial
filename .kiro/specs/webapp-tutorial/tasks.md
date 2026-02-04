@@ -41,7 +41,7 @@
 
 ### Phase 2: FastAPI基礎チュートリアル
 
-- [ ] 2. FastAPIチュートリアルドキュメント作成
+- [X] 2. FastAPIチュートリアルドキュメント作成
 - [x] 2.1 FastAPI入門：最初のREST APIを作るチュートリアルを作成する
   - FastAPIとUvicornのインストール手順を記述
   - 最小限のHello World APIコードを提供（3行程度）
@@ -149,27 +149,27 @@
 
 ### Phase 6: Reactチュートリアル
 
-- [ ] 6. Reactチュートリアルドキュメント作成
-- [ ] 6.1 React入門：プロジェクトセットアップチュートリアルを作成する
+- [x] 6. Reactチュートリアルドキュメント作成
+- [x] 6.1 React入門：プロジェクトセットアップチュートリアルを作成する
   - Viteを用いたReactプロジェクト作成手順を記述
   - プロジェクト構造（src/, App.jsx, main.jsx）を説明
   - `npm run dev`で開発サーバーを起動する手順を解説
   - _Requirements: 6.1_
 
-- [ ] 6.2 Reactコンポーネントとpropsチュートリアルを作成する
+- [x] 6.2 Reactコンポーネントとpropsチュートリアルを作成する
   - 関数コンポーネントの基本構文を解説
   - JSXの書き方とHTMLとの違いを説明
   - propsの受け渡し方法を実例で示す
   - コンポーネントの分割と再利用の基本を解説
   - _Requirements: 6.2, 6.6_
 
-- [ ] 6.3 React Hooks（useState, useEffect）チュートリアルを作成する
+- [x] 6.3 React Hooks（useState, useEffect）チュートリアルを作成する
   - useStateの基本的な使い方を解説（カウンター例）
   - useEffectの使い所を説明（副作用、データフェッチ）
   - useRefの活用例（DOM要素参照）を提供
   - _Requirements: 6.3, 6.4_
 
-- [ ] 6.4 Reactイベント処理とフォームチュートリアルを作成する
+- [x] 6.4 Reactイベント処理とフォームチュートリアルを作成する
   - onClick, onChangeイベントハンドラーの実装例を提供
   - フォーム入力の制御コンポーネント実装を解説
   - fetch/axiosを用いたAPIデータ取得とReact表示を解説
@@ -177,26 +177,26 @@
 
 ### Phase 7: Next.jsチュートリアル
 
-- [ ] 7. Next.jsチュートリアルドキュメント作成
-- [ ] 7.1 Next.js入門：プロジェクトセットアップチュートリアルを作成する
+- [x] 7. Next.jsチュートリアルドキュメント作成
+- [x] 7.1 Next.js入門：プロジェクトセットアップチュートリアルを作成する
   - create-next-appを用いたプロジェクト作成手順を記述
   - App Routerディレクトリ構造（app/, layout.tsx, page.tsx）を説明
   - `npm run dev`で開発サーバーを起動する手順を解説
   - _Requirements: 7.1_
 
-- [ ] 7.2 Next.jsファイルルーティングチュートリアルを作成する
+- [x] 7.2 Next.jsファイルルーティングチュートリアルを作成する
   - 静的ルート（/about）と動的ルート（/posts/[id]）の実装例を提供
   - layout.tsxとpage.tsxの役割を解説
   - Link コンポーネントによるページ遷移を説明
   - _Requirements: 7.2_
 
-- [ ] 7.3 Next.js SSR/SSG/CSRチュートリアルを作成する
+- [x] 7.3 Next.js SSR/SSG/CSRチュートリアルを作成する
   - Server ComponentsとClient Componentsの違いを解説
   - SSR、SSG、CSRの使い分けを実例で説明
   - データフェッチングパターン（async Server Components）を解説
   - _Requirements: 7.3, 7.6_
 
-- [ ] 7.4 Next.js API RoutesとServer Actionsチュートリアルを作成する
+- [x] 7.4 Next.js API RoutesとServer Actionsチュートリアルを作成する
   - API Routes（app/api/hello/route.ts）の実装例を提供
   - Server Actions（'use server'）の基本的な使い方を解説
   - フォーム送信とServer Actionsの統合例を記述
@@ -204,27 +204,27 @@
 
 ### Phase 8: フルスタック統合プロジェクト
 
-- [ ] 8. フルスタック統合チュートリアル作成
-- [ ] 8.1 FastAPI + Reactフルスタックアプリチュートリアルを作成する
+- [x] 8. フルスタック統合チュートリアル作成
+- [x] 8.1 FastAPI + Reactフルスタックアプリチュートリアルを作成する
   - FastAPIバックエンドとReactフロントエンドの接続方法を解説
   - CORS設定（FastAPI CORSMiddleware）を説明
   - 環境変数管理（.envファイル）を解説
   - APIからのデータ取得とReact表示の実装例を提供
   - _Requirements: 8.1, 8.3_
 
-- [ ] 8.2 認証機能実装チュートリアルを作成する
+- [x] 8.2 認証機能実装チュートリアルを作成する
   - JWTトークンによる認証の基本を解説
   - FastAPIでのログイン/登録エンドポイント実装例を提供
   - Reactでのトークン保存（localStorage）とAPI呼び出しを解説
   - _Requirements: 8.2_
 
-- [ ] 8.3 Canvas機能付きフルスタックアプリチュートリアルを作成する
+- [x] 8.3 Canvas機能付きフルスタックアプリチュートリアルを作成する
   - React Canvas ComponentをNext.jsに統合する例を提供
   - Canvas画像をバックエンドにアップロードする実装例を記述
   - 画像一覧表示機能の実装を解説
   - _Requirements: 8.5_
 
-- [ ] 8.4 Docker統合フルスタックアプリチュートリアルを作成する
+- [x] 8.4 Docker統合フルスタックアプリチュートリアルを作成する
   - フルスタックアプリ全体のdocker-compose.yml設定例を提供
   - FastAPI/Djangoバックエンド用のDockerfile最適化（マルチステージビルド）を解説
   - Next.js/Reactフロントエンド用のDockerfile最適化を説明
